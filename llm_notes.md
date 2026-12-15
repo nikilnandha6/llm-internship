@@ -9,11 +9,11 @@ The splitting is based on the trained data
 
 # Prompts
 Prompts are the query that are given to the LLMs by the user. How well the prompt is structured and understandable by the LLM decides how much relevant the generated answer is going to be. The process of designing a well structured prompt is called prompt engineering and it contains 5 types:
-1.zero shot prompting: the query is directly given without any examples
-2.one shot prompting: only one example is given with the query
-3.few shot prompting: multiple prompts are given with the query
-4.role based prompting: the LLM would act as the role mentioned 
-5.chain of thought: to get step by step answers for the query
+1. zero shot prompting: the query is directly given without any examples
+2. one shot prompting: only one example is given with the query
+3. few shot prompting: multiple prompts are given with the query
+4. role based prompting: the LLM would act as the role mentioned 
+5. chain of thought: to get step by step answers for the query
 
 # Context Window
 Context window is how much previous information the LLM can access and answer based on it. The context window's capacity is measured in tokens. Each query and its response uses tokens and when the usage reaches the capacity, the old conversations maybe summarised or removed to make space for the new conversation. So if the capacity of context window is high, then the previous information used to provide results will also be higher.
