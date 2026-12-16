@@ -26,3 +26,9 @@ A model basically contains billions of parameters, which are useful for understa
 
 # Open-source vs closed models
 Open source models are the models whose trained weights are publicly available and people can download and use it in their own computer or server and fine tune it according to their needs. Whereas the weights of the closed models will not be available for download but they can be used through API keys or applications.
+
+
+# Ollama model
+Model name : llama3.2
+Model size : 3B
+Reason : Based on comparing multiple popular models between 1b to 4b sizes (llama3.2:1b, gemma3:4b, qwen2.5:3b, phi4-mini(3.8b), deepseek-r1:1.5b) i found the results generated to be more easily understandable like the models above 3b sizes.
