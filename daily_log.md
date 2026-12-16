@@ -4,3 +4,6 @@
 - where I got stuck: with git commands as i havent used it before
 - what I learned: github, git commands and LLM concepts
 - plan for tomorrow: python refresher and task in python
+
+# Day-2(16-12-2026)
+- 
