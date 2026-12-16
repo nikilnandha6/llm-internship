@@ -29,6 +29,6 @@ Open source models are the models whose trained weights are publicly available a
 
 
 # Ollama model
-Model name : llama3.2
-Model size : 3B
-Reason : Based on comparing multiple popular models between 1b to 4b sizes (llama3.2:1b, gemma3:4b, qwen2.5:3b, phi4-mini(3.8b), deepseek-r1:1.5b) i found the results generated to be more easily understandable like the models above 3b sizes.
+- Model name : llama3.2
+- Model size : 3B
+- Reason : Based on comparing multiple popular models between 1b to 4b sizes (llama3.2:1b, gemma3:4b, qwen2.5:3b, phi4-mini(3.8b), deepseek-r1:1.5b) i found the results generated to be more easily understandable like the models above 3b sizes.
