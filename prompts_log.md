@@ -43,7 +43,7 @@ In summary:
 These terms are not mutually exclusive, and they often overlap. For example, ML can be used to train DL models, and DL can be used to generate new data for ML applications.
 
 ## Q3.Mathematics – Logical Reasoning
-## A bat and a ball cost ₹110 in total. The bat costs ₹100 more than the ball. How much does the ball cost? Explain your reasoning.
+### A bat and a ball cost ₹110 in total. The bat costs ₹100 more than the ball. How much does the ball cost? Explain your reasoning.
 Let's break this problem down step by step:
 1. The total cost of the bat and the ball is ₹110.
 2. The bat costs ₹100 more than the ball. This means that if we subtract ₹100 from the bat's cost, we will get the cost of the ball.
