@@ -13,8 +13,22 @@
 - plan for tomorrow: complete the chat_cli.py Python program
 
 ## Day-3(17-12-2026)
-- what i did: learned abput ollama client, made terminal chatbot to switch between models
+- what i did: learned about ollama client, made terminal chatbot to switch between models
 - what i produced: a chatbot in terminal with chat history
 - where i got stuck: linking ollama library and using it
 - what i learned: how to create and use ollama client 
 - plan for tomorrow: add text file summarizer to the chatbot
+
+## Day-4(21-12-2026)
+- what i did: made the chatbot to specifically answer questions about cars
+- what i produced: the chatbot with text summarizer and answer questions based on the text in the file
+- where i got stuck: creating UI and database connection for the chatbot
+- what i learned: how to connect database 
+- plan for tomorrow: connect database for chat history
+
+## Day-5(22-12-2026)
+- what i did: made the chatbot's UI with login and registration pages and conected chat history to database
+- what i produced: chatbot with chat history for individual users
+- where i got stuck: creating UI and linking all the pages(login,registration,chatbot) together
+- what i learned: streamlit frontend
+- plan for tomorrow: refine the chatbot even more
