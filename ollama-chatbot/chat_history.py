@@ -61,3 +61,22 @@ def get_messages(session_id):
     cursor.close()
     connection.close()
     return result
+
+def get_sessions(user_id):
+    connection=psycopg.connect(
+        host="localhost",
+        port=5432,
+        dbname="chat_cli",
+        user="postgres",
+        password="Rapid@7651"
+    )
+
+    cursor=connection.cursor()
+    cursor.execute(
+        "SELECT session_id,created_at FROM chat_sessions WHERE user_id=%s ORDER BY created_at DESC;",
+        (user_id,)
+    )
+    result=cursor.fetchall()
+    cursor.close()
+    connection.close()
+    return result
