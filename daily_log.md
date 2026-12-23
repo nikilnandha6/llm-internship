@@ -32,3 +32,10 @@
 - where i got stuck: creating UI and linking all the pages(login,registration,chatbot) together
 - what i learned: streamlit frontend
 - plan for tomorrow: refine the chatbot even more
+
+## Day-6(23-12-2026)
+- what i did: added file upload to the chatbot
+- what i produced: working summarizer with chatbot
+- where i got stuck: angular
+- what i learned: angular introduction refresher
+- plan for tomorrow: learn angular basics
