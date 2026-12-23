@@ -78,6 +78,26 @@ elif st.session_state.page == "chatbot":
         ["qwen2.5:3b", "llama3.2"]
     )
 
+    uploaded_file=st.file_uploader(
+        "Upload a text file",
+        type=["txt"]
+    )
+    if uploaded_file is not None:
+        content=uploaded_file.read().decode("utf-8")
+        st.write(content)
+        if st.button("Summarize"):
+            response = client.chat(
+                model=model,
+                messages=[
+                    {
+                        "role": "user",
+                        "content": f"Summarize the following text:\n\n{content}"
+                    }
+                ]
+            )
+            st.subheader("Summary")
+            st.write(response.message.content)
+
     messages=[
         {
             "role": "system",
