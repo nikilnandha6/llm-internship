@@ -39,3 +39,17 @@
 - where i got stuck: angular
 - what i learned: angular introduction refresher
 - plan for tomorrow: learn angular basics
+
+## Day-7(24-12-2026)
+- what i did: learnt angular and fastapi basics
+- what i produced: working resume summarizer with chatbot
+- where i got stuck: angular
+- what i learned: angular and fastapi
+- plan for tomorrow: implement in resume summarizer project
+
+## Day-8(29-12-2026)
+- what i did: learnt about JWT, hashing, fastapi and angular
+- what i produced: login and registration pages of the resume summarizer
+- where i got stuck: interconnecting pages and request and response
+- what i learned: HTTP requests, password hashing, JWT
+- plan for tomorrow: develop main chat page
