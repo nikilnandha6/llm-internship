@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+backend/uploads/
+backend/chroma_db/
+node_modules/
+.angular/

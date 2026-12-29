@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+psycopg[binary]
+python-dotenv
+ollama
+pymupdf
+python-docx
+chromadb
+pwdlib[argon2]
+python-jose[cryptography]
