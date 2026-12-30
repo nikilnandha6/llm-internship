@@ -1,0 +1,34 @@
+<div class="upload-container">
+
+  <h2>Upload Your Resumes</h2>
+
+  <p>You can upload a maximum of 5 resumes.</p>
+
+  <input
+    type="file"
+    accept=".pdf,.docx"
+    multiple
+    (change)="onFilesSelected($event)"
+  >
+
+  <div>
+    <h3>Selected Files</h3>
+
+    <ul>
+      @for (file of selectedFiles; track file.name) {
+        <li>{{ file.name }}</li>
+      }
+    </ul>
+  </div>
+
+  <button
+  type="button"
+  (click)="uploadResumes()"
+  [disabled]="selectedFiles.length === 0 || uploading"
+>
+  {{ uploading ? 'Uploading...' : 'Upload Resumes' }}
+</button>
+
+  <p>{{ message }}</p>
+
+</div>

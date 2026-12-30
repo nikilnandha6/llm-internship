@@ -1,11 +1,60 @@
+
 <div class="chat-container">
 
-  <h1>Resume Chatbot</h1>
+  <header class="chat-header">
+    <h1>Resume Chatbot</h1>
 
-  <p>Welcome! You are logged in.</p>
+    <button type="button" (click)="onLogout()">
+      Logout
+    </button>
+  </header>
 
-  <button type="button" (click)="onLogout()">
-    Logout
-  </button>
+  <div class="messages">
+
+    @for (message of messages; track $index) {
+
+      <div
+        class="message"
+        [class.user-message]="message.sender === 'user'"
+        [class.bot-message]="message.sender === 'bot'"
+      >
+
+        <strong>
+          {{ message.sender === 'user' ? 'You' : 'Chatbot' }}
+        </strong>
+
+        <p>{{ message.text }}</p>
+
+      </div>
+
+    }
+
+    @if (loading) {
+      <div class="message bot-message">
+        Chatbot is thinking...
+      </div>
+    }
+
+  </div>
+
+  <div class="chat-input">
+
+    <input
+      type="text"
+      [(ngModel)]="question"
+      placeholder="Ask something about your resume..."
+      (keyup.enter)="sendMessage()"
+      [disabled]="loading"
+    >
+
+    <button
+      type="button"
+      (click)="sendMessage()"
+      [disabled]="loading || !question.trim()"
+    >
+      Send
+    </button>
+
+  </div>
 
 </div>

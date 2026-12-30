@@ -4,8 +4,14 @@ from pydantic import BaseModel
 from auth.register import register
 from auth.login import login
 from auth.dependencies import get_current_user
+from resume_upload import router as resume_router
+from chatbot import generate_answer
+from chat_history import save_chat
+from chat_history import get_chat_history
 
 app = FastAPI()
+
+app.include_router(resume_router)
 
 app.add_middleware(
     CORSMiddleware,
@@ -99,3 +105,48 @@ def get_user(user_id: int = Depends(get_current_user)):
         "message": "You are authenticated!",
         "user_id": user_id
     }
+
+class ChatRequest(BaseModel):
+    question: str
+
+
+@app.post("/chat")
+def chat(
+    request: ChatRequest,
+    user_id: int = Depends(get_current_user)
+):
+
+    # Generate chatbot answer
+    answer = generate_answer(
+        request.question,
+        user_id
+    )
+
+    # Save question and answer in PostgreSQL
+    save_chat(
+        user_id,
+        request.question,
+        answer
+    )
+
+    return {
+        "question": request.question,
+        "answer": answer
+    }
+
+
+@app.get("/chat-history")
+def chat_history(
+    user_id: int = Depends(get_current_user)
+):
+
+    history = get_chat_history(user_id)
+
+    return [
+        {
+            "question": row[0],
+            "answer": row[1],
+            "created_at": row[2]
+        }
+        for row in history
+    ]
